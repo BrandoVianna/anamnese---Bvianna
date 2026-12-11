@@ -545,6 +545,20 @@ body::before{background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(184,151
             <label>WhatsApp</label>
             <input type="tel" class="open-field" name="whatsapp" placeholder="(11) 99999-9999" required>
           </div>
+          <div class="field-wrap" style="grid-column:1/-1">
+            <label>Cidade</label>
+            <input type="text" class="open-field" name="cidade" placeholder="Ex.: São Paulo / SP" required>
+          </div>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="q-label">Você é dono(a) ou sócio(a) da clínica?</div>
+        <div class="options" data-name="dono_socio" data-max="1">
+          <span class="opt" data-value="Sim, sou dono(a)">Sim, sou dono(a)</span>
+          <span class="opt" data-value="Sim, sou sócio(a)">Sim, sou sócio(a)</span>
+          <span class="opt" data-value="Sou gestor(a) / administro, mas não sou dono(a)">Sou gestor(a), mas não sou dono(a)</span>
+          <span class="opt" data-value="Não, atendo em clínica de terceiros">Não, atendo em clínica de terceiros</span>
         </div>
       </div>
 
@@ -837,7 +851,7 @@ body::before{background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(184,151
 ━━━━━━━━━━━━━━━━━━━━━
 
 👤 *IDENTIFICAÇÃO*
-${line('Nome', d.nome)}${line('WhatsApp', d.whatsapp)}${line('Especialidade', d.especialidade)}${line('Tempo de atuação', d.tempo_atuacao)}
+${line('Nome', d.nome)}${line('WhatsApp', d.whatsapp)}${line('Cidade', d.cidade)}${line('Dono/sócio', d.dono_socio)}${line('Especialidade', d.especialidade)}${line('Tempo de atuação', d.tempo_atuacao)}
 ━━━━━━━━━━━━━━━━━━━━━
 💰 *RECEITA*
 ${line('Pacientes/mês', d.pacientes_mes)}${line('Faturamento atual', d.faturamento_atual)}${line('Oscilação', d.oscilacao_faturamento)}${line('Recebimento', d.forma_recebimento)}
